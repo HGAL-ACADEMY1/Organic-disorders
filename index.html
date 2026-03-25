@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Organic Mental Disorder - HGAL Academy</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts: Merriweather -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&display=swap" rel="stylesheet">
+    
+    <style>
+        /* Base styling and Typography */
+        body {
+            font-family: 'Merriweather', serif;
+            /* Dark gradient background (not pure black) */
+            background: linear-gradient(to bottom, #1a1c23 0%, #0f1115 50%, #12141a 100%);
+            color: #e2e8f0; /* High contrast soft white/gray */
+            font-size: 26px;
+            line-height: 1.85;
+            margin: 0;
+            padding: 0;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Accent Colors for emphasis */
+        strong, b {
+            color: #5eead4; /* Soft teal for keywords */
+            font-weight: 700;
+        }
+        
+        h1, h2, h3, h4 {
+            color: #99f6e4;
+            font-weight: 900;
+            line-height: 1.4;
+            margin-top: 1.5em;
+            margin-bottom: 0.5em;
+        }
+
+        /* Scroll Progress Bar */
+        #progress-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 6px;
+            background: rgba(255, 255, 255, 0.05);
+            z-index: 1000;
+        }
+        #progress-bar {
+            height: 100%;
+            background: #5eead4;
+            width: 0%;
+            box-shadow: 0 0 10px #5eead4;
+            transition: width 0.1s ease-out;
+        }
+
+        /* Scrollbar customization for a premium feel */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0f1115;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #374151;
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #5eead4;
+        }
+
+        /* Dynamic Popping/Fade-in Animation */
+        .pop-in {
+            opacity: 0;
+            transform: translateY(35px) scale(0.98);
+            transition: all 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            margin-bottom: 2rem; /* Generous paragraph spacing */
+        }
+        .pop-in.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        /* List styling for continuous flow */
+        ul, ol {
+            padding-left: 1.5em;
+            margin-bottom: 2rem;
+        }
+        li {
+            margin-bottom: 1rem;
+        }
+        li::marker {
+            color: #5eead4;
+        }
+
+        /* VIP Button Animation */
+        @keyframes pulse-glow {
+            0% { box-shadow: 0 0 0 0 rgba(94, 234, 212, 0.7); transform: scale(1); }
+            50% { box-shadow: 0 0 20px 10px rgba(94, 234, 212, 0); transform: scale(1.02); }
+            100% { box-shadow: 0 0 0 0 rgba(94, 234, 212, 0); transform: scale(1); }
+        }
+        .vip-button {
+            display: inline-block;
+            background: #0d9488;
+            color: #ffffff !important;
+            font-weight: 700;
+            padding: 12px 36px;
+            border-radius: 50px;
+            text-decoration: none;
+            animation: pulse-glow 2s infinite;
+            transition: background 0.3s;
+            margin-top: 10px;
+        }
+        .vip-button:hover {
+            background: #0f766e;
+        }
+
+        /* Layout wrapper */
+        .chat-container {
+            max-w-4xl;
+            margin: 0 auto;
+            padding: 40px 20px 100px 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Scroll Progress Bar -->
+    <div id="progress-container">
+        <div id="progress-bar"></div>
+    </div>
+
+    <div class="chat-container max-w-3xl mx-auto">
+        
+        <!-- Header / Logo -->
+        <div class="flex justify-center mb-16 mt-8 pop-in">
+            <!-- The logo is requested to be visible in size 3500px, but scaled to fit the screen beautifully while maintaining massive resolution -->
+            <img src="https://i.imgur.com/eP0BFrd.png" alt="HGAL Academy Logo" style="width: 100%; max-width: 600px; height: auto; filter: drop-shadow(0px 4px 12px rgba(94,234,212,0.2));">
+        </div>
+
+        <!-- Continuous Lecture Content -->
+        
+        <p class="pop-in">
+            Welcome to this lecture, right now we shall dive into a very fascinating and important topic in the medical world called <strong>Organic Mental Disorders</strong>! 🧠
+        </p>
+
+        <p class="pop-in">
+            Imagine your brain is like a super-powerful, glowing computer. Normally, it works perfectly. But sometimes, this computer can start acting differently—not because of a tiny software glitch, but because the actual physical hardware (the brain itself) got hurt or sick. That is exactly what an <strong>organic mental disorder</strong> is!
+        </p>
+
+        <p class="pop-in">
+            In simple terms, these are behavioral or psychological changes that happen because there is a temporary or permanent problem with how the brain functions. And here is the key point: doctors can actually find and diagnose a real physical disease or damage in the brain causing this. In the big medical dictionary used by doctors worldwide, called the <strong>ICD-10</strong>, these disorders are officially classified under a special group called <strong>Fo</strong>. 📁
+        </p>
+
+        <p class="pop-in">
+            Okay, let’s now move on to how doctors classify or group these organic mental disorders. There are five main categories we need to look at:
+        </p>
+
+        <ul class="pop-in">
+            <li><strong>1. Dementia</strong> (When memory and thinking slowly fade)</li>
+            <li><strong>2. Delirium</strong> (When the brain gets suddenly confused and cloudy)</li>
+            <li><strong>3. Organic Amnestic Syndrome</strong> (When the brain specifically loses its memory power)</li>
+            <li><strong>4. Mental disorders due to brain damage, dysfunction, and physical disease</strong></li>
+            <li><strong>5. Personality and behavioural disorders due to brain disease, damage, and dysfunction</strong></li>
+        </ul>
+
+        <p class="pop-in">
+            Next, we’ll look at the first big one on our list: <strong>Dementia</strong>, which is sometimes called <strong>Chronic Organic Brain Syndrome</strong>. 🕰️
+        </p>
+
+        <p class="pop-in">
+            Dementia is what happens when a person slowly loses their global brain powers—their intellect, their memory, and even their personality changes over time. But here is a very important clue: even though they are forgetting things, <em>they are fully awake and conscious</em>. They aren't sleeping or in a coma; their brain's filing cabinet is just getting a bit rusty.
+        </p>
+
+        <p class="pop-in">
+            Who gets Dementia? Well, looking at the <strong>incidence</strong> (how often it happens), it is much more common in elderly grandpas and grandmas than in middle-aged adults. In fact, it increases as people get older! It affects only about <strong>0.1 percent</strong> of people below 60 years old, but it jumps all the way up to <strong>15 to 20 percent</strong> in folks who are 80 years of age! 📈
+        </p>
+
+        <p class="pop-in">
+            Now that we understand what Dementia is, let’s talk about its <strong>Etiology</strong>—which is just a fancy doctor word for "What causes it?" We divide the causes into two buckets: the ones we cannot cure (untreatable/irreversible) and the ones we can actually fix (treatable/reversible).
+        </p>
+
+        <p class="pop-in">
+            <strong>Bucket 1: Untreatable and Irreversible Causes 🚫</strong><br>
+            These are diseases where the central nervous system (CNS) slowly degenerates or breaks down over time. They include:
+        </p>
+        <ul class="pop-in">
+            <li><strong>Alzheimer’s disease:</strong> This is the most common cause of all dementing illnesses. It's like the brain cells slowly turning off one by one.</li>
+            <li><strong>Pick’s disease</strong></li>
+            <li><strong>Huntington’s disease</strong></li>
+            <li><strong>Parkinson’s disease</strong></li>
+        </ul>
+
+        <p class="pop-in">
+            <strong>Bucket 2: Treatable and Reversible Causes 🛠️</strong><br>
+            These are causes that, if the doctor catches them in time, can be fixed! Let's explore them:
+        </p>
+        <ul class="pop-in">
+            <li><strong>Vascular causes:</strong> Like multi-infarct dementia. Imagine tiny pipes carrying blood in the brain getting blocked.</li>
+            <li><strong>Intracranial space occupying lesions:</strong> This means something like a tumor is taking up space inside the skull and squishing the brain.</li>
+            <li><strong>Metabolic disorders:</strong> If the liver (hepatic failure) or kidneys (renal failure) stop cleaning the blood, the toxins can confuse the brain.</li>
+            <li><strong>Endocrine disorders:</strong> Problems with hormones, like myxedema (thyroid problem) or Addison’s disease.</li>
+            <li><strong>Infections:</strong> Germs attacking the brain, such as AIDS, meningitis, or encephalitis.</li>
+            <li><strong>Intoxication:</strong> Poisoning the brain with too much alcohol, heavy metals like lead or arsenic, or a medicine overdose (chronic barbiturate poisoning).</li>
+            <li><strong>Anoxia:</strong> The brain isn't getting enough oxygen! This can happen from anemia, problems after anesthesia, or chronic respiratory (breathing) failure.</li>
+            <li><strong>Vitamin deficiency:</strong> The brain needs food! Especially a lack of thiamine and nicotine (niacin/vitamin B).</li>
+            <li><strong>Miscellaneous:</strong> Other accidents like a severe heatstroke, epilepsy, or an electric shock injury. ⚡</li>
+        </ul>
+
+        <p class="pop-in">
+            At this point, it’s important to consider how Dementia happens over time. It doesn't happen all at once; it happens in steps. Let's look at the <strong>Stages of Dementia</strong>:
+        </p>
+
+        <p class="pop-in">
+            <strong>Stage I: Early stage (lasts 2 to 4 years) 🌱</strong><br>
+            In the beginning, the person just seems a bit forgetful. They might lose interest in their surroundings (the environment), hesitate before starting actions, and you might notice they perform poorly at work. It just seems like they are having "off" days.
+        </p>
+
+        <p class="pop-in">
+            <strong>Stage II: Middle stage (lasts 2 to 12 years) 🍂</strong><br>
+            Things get a bit tougher here. Their memory loss becomes progressive (it keeps getting worse). If you ask them a question, they hesitate to answer. They have a hard time following simple instructions, like "Please bring me the red cup." They can become irritable and anxious. You might see them wandering around aimlessly, forgetting to brush their teeth or bathe (neglecting personal hygiene), and they start pulling away from friends (social isolation).
+        </p>
+
+        <p class="pop-in">
+            <strong>Stage III: Final stage (lasts up to a year) ❄️</strong><br>
+            This is the saddest stage. The person loses a lot of weight because they aren't eating enough food. They can no longer talk or communicate, and heartbreakingly, they might not even recognize their own family members. They lose control over going to the bathroom (incontinence of urine and feces), and eventually lose the ability to even stand up and walk. Sadly, death usually happens because food or liquid accidentally goes into their lungs, causing a severe infection called aspiration pneumonia.
+        </p>
+
+        <p class="pop-in">
+            Let's now dive into what doctors actually see when they examine a patient with the most common type, Alzheimer’s. We call these the <strong>Clinical Features (for Alzheimer’s Type)</strong>. I'll break down the medical terms so they make perfect sense: 🩺
+        </p>
+
+        <ul class="pop-in">
+            <li><strong>Personality changes:</strong> They lose interest in everyday things, their brain gets tired easily (mental fatigability), they become self-centered, withdrawn, and stop taking care of themselves.</li>
+            <li><strong>Memory impairment:</strong> They especially forget things that happened *recently*. They might remember a song from 40 years ago but forget what they ate for breakfast today!</li>
+            <li><strong>Cognitive impairment:</strong> They get disoriented (don't know where they are), have poor judgment, struggle to understand invisible or complex ideas (difficulty in abstraction), and their attention span shrinks.</li>
+            <li><strong>Affective impairment:</strong> Their emotions are everywhere! Their mood changes quickly (labile mood), they get easily irritated, or become very sad and depressed.</li>
+            <li><strong>Behavioural impairment:</strong> They might repeat the same actions over and over (stereotyped behaviour), act inappropriately regarding intimacy (alteration in sexual drives), or show neurotic/psychotic behaviours.</li>
+            <li><strong>Neurological impairment:</strong> The brain’s wires get crossed. They might get <strong>aphasia</strong> (forgetting how to speak or understand words), <strong>apraxia</strong> (forgetting how to do physical tasks like tying a shoe), <strong>agnosia</strong> (looking at a familiar object, like a fork, and not knowing what it is), as well as having seizures or headaches.</li>
+            <li><strong>Catastrophic reaction:</strong> Imagine being given a math test you can't solve, and getting so frustrated you panic! That's what happens here. They get agitated. They try to hide their failing brain by changing the subject, cracking a joke, or distracting the person talking to them so they don't look foolish. It’s a defense mechanism! 🛡️</li>
+            <li><strong>Sundowner syndrome:</strong> Just like it sounds, when the sun goes down, things get worse! When the lights dim and the house gets quiet at night, the patient gets drowsy, confused, and clumsy (ataxia). Because it's dark and they lack orienting cues, they are very prone to accidentally falling at night. 🌙</li>
+        </ul>
+
+        <p class="pop-in">
+            How does this illness progress? The <strong>Course and Prognosis</strong> tell us that it has an insidious onset—meaning it sneaks up on you very quietly—but it causes a slow, progressive deterioration. It slowly gets worse over time.
+        </p>
+
+        <p class="pop-in">
+            Now, let's look at the <strong>Treatment</strong>. 💊<br>
+            I must tell you honestly, until now, there is no magical medicine that can completely cure Alzheimer’s disease. However, science is trying! In Western countries, a drug called <strong>"Tacrine"</strong> is being used. Tacrine (also known as Tetra hydro amino acridine) is a long-acting medicine that stops a helpful brain chemical called acetylcholine from breaking down. This helps delay how fast the illness gets worse.
+        </p>
+
+        <p class="pop-in">
+            Doctors can also give medicines to help with the symptoms (Symptomatic relief):
+        </p>
+        <ul class="pop-in">
+            <li><strong>Benzodiazepines</strong> to help them sleep (insomnia) and calm their anxiety.</li>
+            <li><strong>Antidepressants</strong> to help if they feel deeply sad or depressed.</li>
+            <li><strong>Antipsychotics</strong> to stop them from seeing or believing things that aren't real (hallucinations and delusions).</li>
+            <li><strong>Anticonvulsants</strong> to control seizures if they happen.</li>
+        </ul>
+
+        <p class="pop-in">
+            Okay, let’s now move on to something super important: <strong>Nursing Intervention!</strong> How do we take care of someone with Dementia? It's all about love, patience, and safety. 🫂
+        </p>
+
+        <p class="pop-in">
+            <strong>1. Provide a safe environment:</strong><br>
+            Make sure the house lights are bright enough so they can see. Hide dangerous things like matches, bleach, or paint where they can't reach them. Arrange the room to minimize hazards so they don't trip and fall. And very importantly, never allow them to take their medications alone, because they might take too much by accident!
+        </p>
+
+        <p class="pop-in">
+            <strong>2. Establish good interpersonal relationships:</strong><br>
+            When you talk to them, speak clearly and don't rush. Take your time! Since complex questions confuse them, it is best to ask simple questions that only require a "yes" or "no" answer. 🗣️
+        </p>
+
+        <p class="pop-in">
+            <strong>3. Facilitate adequate grooming, hygiene, and daily activities:</strong><br>
+            Everyone likes to feel pretty or handsome! Compliment them when they look good. Check their fingernails and toenails regularly, and if they can't cut them, do it for them. Encourage and gently help them brush their teeth and bathe. Also, people with dementia sometimes lock themselves in the bathroom and forget how to unlock it! If this happens, it's safest to just remove the lock on the bathroom door. Remind them to go to the toilet regularly, leave the toilet door open so they see it, and leave a light on at night so they can find their way. 🪥
+        </p>
+
+        <p class="pop-in">
+            <strong>4. Maintain adequate food and fluid intake:</strong><br>
+            Give them plenty of time to eat; don't rush their meals. Give them a healthy diet full of fiber (like fruits, vegetables, and whole wheat) to stop their tummy from getting blocked (constipation). Gently tell them what meal it is (breakfast, lunch) and what they are eating. Make sure the food isn't too hot to burn them, or too cold. 🍲
+        </p>
+
+        <p class="pop-in">
+            <strong>5. Facilitate adequate rest and sleep:</strong><br>
+            Keep their bedroom calm and quiet. Make sure they are wearing clean, dry clothes. Giving them gentle, regular exercises during the day will actually help them sleep much better at night! 🛏️
+        </p>
+
+        <p class="pop-in">
+            <strong>6. Facilitate orientation (helping them know where they are):</strong><br>
+            Remind them of reality to reduce their confusion. Use a clock with a huge face so they can easily see the time. Put up a large calendar where you can tear off a page each day. Give them newspapers to keep them interested in what's happening in the world. Always remind them where they are, who you are, and what time it is before you approach them, so you don't startle them! 🕰️
+        </p>
+
+        <p class="pop-in">
+            <strong>7. Decrease inappropriate behaviour and encourage social skills:</strong><br>
+            If they do something good, praise them (reinforce socially acceptable skills)! Avoid "over-correcting" or scolding them if they mess up. You will have to repeat information to them many times, and that is perfectly okay. Focus on what they do <em>well</em> instead of their mistakes. If they do something mildly unacceptable, sometimes it's best to just ignore it rather than cause a fight. 🤝
+        </p>
+
+        <p class="pop-in">
+            <strong>8. Increase interest in surroundings:</strong><br>
+            Make every day special! Bring them joy by taking them for a walk, listening to their favorite music, or just chatting about the day. Bring around their old friends so they can reminisce and talk happily about the old days. 🎶
+        </p>
+
+        <p class="pop-in">
+            <strong>9. Involve the family and community:</strong><br>
+            Teach the family about the disease. Connect them with helpful groups—for example, the Alzheimer’s and Related Disorders Society of India (ARDSI), which started in 1992 and is a national organization dedicated to dementia care, support, and research. Because wandering is such a huge problem, the patient must *always* carry an identity card in their pocket just in case they get lost. And make sure to give them their prescribed medications exactly on time to prevent anger or hallucinations. 🏥
+        </p>
+
+        <p class="pop-in">
+            Now that we deeply understand Dementia, let’s talk about the second major disorder: <strong>Delirium</strong>, also known as <strong>Acute Organic Brain Syndrome</strong>. 🌩️
+        </p>
+
+        <p class="pop-in">
+            Unlike Dementia which is slow and sleepy, Delirium is an *acute* (sudden and fast) mental disorder. It’s like a sudden storm in the brain! The person gets a cloudy, impaired consciousness, they become completely disoriented, their perception gets all messed up, and they become very restless.
+        </p>
+
+        <p class="pop-in">
+            <strong>Incidence:</strong> Delirium is actually the most common of all organic mental disorders! About 10 to 25 percent of patients resting in medical-surgical hospital beds get it, and a huge 20 to 40 percent of elderly (geriatric) patients get it while hospitalized. It happens even more frequently to patients who just got out of a surgery (postoperative). 🏥
+        </p>
+
+        <p class="pop-in">
+            <strong>Etiology (What causes this sudden storm?):</strong>
+        </p>
+        <ul class="pop-in">
+            <li><strong>Vascular:</strong> High blood pressure damaging the brain (hypertensive encephalopathy), hardening of brain arteries (cerebral arteriosclerosis), or bleeding inside the skull (intracranial hemorrhage).</li>
+            <li><strong>Infections:</strong> Severe brain infections like encephalitis or meningitis.</li>
+            <li><strong>Neoplastic:</strong> Tumors taking up space (space occupying lesions).</li>
+            <li><strong>Intoxication:</strong> Poisoning from alcohol/drugs, or the shocking withdrawal effect when a person suddenly stops taking relaxing drugs (sedative-hypnotics).</li>
+            <li><strong>Traumatic:</strong> Hitting the head very hard causing bleeding (subdural/epidural hematoma), confusion, cuts to the brain (laceration), after-surgery shock, or severe heatstroke.</li>
+            <li><strong>Vitamin deficiency:</strong> Missing important vitamins, like thiamine.</li>
+            <li><strong>Endocrine and metabolic:</strong> Sugar crashing (diabetic coma and shock), kidney failure (uremia), thyroid problems (myxedema, hyperthyroidism), or liver (hepatic) failure.</li>
+            <li><strong>Metals and toxins:</strong> Poisoning from heavy metals like lead, manganese, mercury, or breathing dangerous carbon monoxide.</li>
+            <li><strong>Anoxia:</strong> The brain starving for oxygen because of severe anemia, or heart/lung failure.</li>
+        </ul>
+
+        <p class="pop-in">
+            <strong>Clinical Features (What does a Delirium storm look like?):</strong> 🌪️
+        </p>
+        <ul class="pop-in">
+            <li><strong>Impairment of consciousness:</strong> Their mind gets super cloudy. They might go from just being drowsy, to a heavy sleep (stupor), or even slip into a coma.</li>
+            <li><strong>Impairment of attention:</strong> They can't focus. If you try to talk to them, their attention drifts away instantly.</li>
+            <li><strong>Perceptual disturbances:</strong> They see things that aren't there (illusions and visual hallucinations). They might think a shadow is a monster!</li>
+            <li><strong>Disturbance of cognition:</strong> They can't think straight. They lose their immediate and recent memory, they can't understand complex things, and their reaction time is super slow.</li>
+            <li><strong>Psychomotor disturbance:</strong> They might be frozen and slow (hypoactive) or wild and hyper (hyperactive). A very unique sign is aimlessly picking or pulling at their bed sheets (the doctor word for this is <em>flocculation</em>). They also get startled very easily!</li>
+            <li><strong>Disturbance of the sleep-wake cycle:</strong> Their internal clock breaks. They might not sleep at all (insomnia), sleep all day and stay awake all night (reversal), get sleepy during the day, and their symptoms get much worse at night. They suffer from terrifying nightmares that continue into real life as hallucinations when they wake up!</li>
+            <li><strong>Emotional disturbances:</strong> They are caught in a whirlwind of feelings: depression, intense anxiety, terror, anger (irritability), sudden extreme happiness (euphoria), absolute blankness (apathy), or a confused wondering perplexity.</li>
+        </ul>
+
+        <p class="pop-in">
+            <strong>Course and Prognosis:</strong> The onset is abrupt. Boom! It hits suddenly. The good news? The episode is usually very brief, lasting for only about a week. ⏳
+        </p>
+
+        <p class="pop-in">
+            <strong>Treatment for Delirium:</strong><br>
+            The fastest way to fix it is to identify the root cause and correct it immediately! For example:
+            If their blood sugar is dangerously low (hypoglycemia), doctors push <strong>50 mg of 50 percent dextrose IV</strong> directly into their veins.
+            If they lack oxygen (hypoxia), give them <strong>O2</strong>.
+            If their brain is starving for Vitamin B1 (thiamine deficiency), give <strong>100 mg of B1 IV</strong>.
+            If their body fluids are a mess, give them <strong>IV fluids</strong> to fix the electrolyte imbalance. 💧<br>
+            To calm the symptoms (symptomatic measures), doctors might use benzodiazepines (like 10 mg diazepam or 2 mg lorazepam IV) or antipsychotics (like 5 mg haloperidol or 50 mg chlorpromazine IM).
+        </p>
+
+        <p class="pop-in">
+            <strong>Nursing Intervention for Delirium:</strong> 🩺
+        </p>
+        <ul class="pop-in">
+            <li><strong>Providing a safe environment:</strong> Limit noises and bright flashing lights (restrict environmental stimuli). Keep the room calm and nicely lit. <em>Always</em> have someone sitting by the bed to reassure them. Because the patient is terrified of the monsters they are hallucinating, you must take special precautions to protect them from hurting themselves or others while they are scared!</li>
+            <li><strong>Alleviating patient’s fear and anxiety:</strong> If a coat hanger looks like a scary man to them, remove it! Remove any object they might misinterpret. Try to have the *same* friendly nurse stay by their side all the time so they recognize a familiar face. Keep the room well-lit at night to chase away the shadows.</li>
+            <li><strong>Meeting the physical needs:</strong> Give them full physical care. If they have a high fever, use cool cloths to bring it down. Write down exactly how much water they drink and how much they pee (intake and output chart). Keep their mouth clean and skin safe. Watch their vital signs. <strong>Warning!</strong> Watch them closely—if they become extremely drowsy, it might mean they are slipping into a coma! 🚨</li>
+            <li><strong>Facilitate orientation:</strong> Gently and repeatedly tell them where they are, what day it is, and the time. Keep introducing yourself by name, even if they call you the wrong name. Put a big calendar in the room. Once the storm passes and the acute stage is over, take them outside to meet others.</li>
+        </ul>
+
+        <p class="pop-in">
+            Next, we’ll look at <strong>Organic Amnestic Syndrome</strong>. 🧠✂️
+        </p>
+
+        <p class="pop-in">
+            Imagine taking a pair of scissors and cutting out the "memory saving" wire in a computer. That’s Organic Amnestic Syndrome. The person has a huge impairment of memory and intellect due to an organic cause, BUT they are completely awake and conscious! There is no clouding or delirium here.
+        </p>
+
+        <p class="pop-in">
+            <strong>Etiology (Causes):</strong><br>
+            The most famous cause is a severe lack of thiamine (vitamin B1), usually caused by drinking far too much alcohol for a long time (chronic alcoholism). This leads to a famous condition called <strong>"Wernicke-Korsakoff syndrome"</strong>. 
+            <em>Wernicke’s encephalopathy</em> is the sharp, acute storm phase right before the memory loss hits. Then, <em>Korsakoff’s syndrome</em> is the permanent, chronic phase where the memory is broken.
+            Other causes include hitting the head hard (head trauma), a surgery that removes parts of the brain (bilateral temporal lobectomy), lack of oxygen (hypoxia), brain tumors, a severe brain infection (herpes simplex encephalitis), or a stroke.
+        </p>
+
+        <p class="pop-in">
+            <strong>Clinical Features:</strong>
+        </p>
+        <ul class="pop-in">
+            <li><strong>Recent memory impairment:</strong> They can't remember what happened 5 minutes ago.</li>
+            <li><strong>Anterograde and retrograde amnesia:</strong> Anterograde means they can't make <em>new</em> memories moving forward. Retrograde means they forgot things that happened in the <em>past</em>.</li>
+            <li><strong>No impairment of immediate memory:</strong> Interestingly, if you tell them a number, they can repeat it right back to you instantly, but they will forget it 2 minutes later!</li>
+        </ul>
+        <p class="pop-in">
+            <strong>Management:</strong> You simply have to treat the underlying cause!
+        </p>
+
+        <p class="pop-in">
+            At this point, we will briefly touch on <strong>Mental Disorders due to Brain Damage, Dysfunction, and Physical Disease</strong>. 🤕
+        </p>
+
+        <p class="pop-in">
+            These are mental problems caused directly by a disease in the brain, a disease in the whole body, or toxic substances. 
+        </p>
+        <ul class="pop-in">
+            <li><strong>Primary cerebral diseases:</strong> The problem is right in the brain itself. Examples: Epilepsy, brain inflammation (encephalitis), head trauma, brain tumors (neoplasms), blood vessel disease in the brain, or being born with a brain that formed differently (cerebral malformations).</li>
+            <li><strong>Systemic disorders:</strong> The problem is somewhere else in the body, but it hurts the brain. Examples: Low thyroid (Hypothyroidism), Cushing’s disease, lack of oxygen (hypoxia), very low blood sugar (hypoglycemia), autoimmune diseases like systemic lupus erythematosis, or cancer outside the skull.</li>
+            <li><strong>Drugs:</strong> Things you put in the body. Examples: Steroids, blood pressure medicine (antihypertensives), malaria medicine, alcohol, or psychoactive drugs.</li>
+        </ul>
+        <p class="pop-in">
+            When these problems hit, they can cause specific psychiatric issues like Organic hallucinations, Organic catatonic disorder, Organic delusional disorder, Organic mood disorder, or Organic anxiety disorder.
+        </p>
+
+        <p class="pop-in">
+            Finally, let’s wrap up by looking at <strong>Personality and Behavioural Disorders Due to Brain Disease, Damage and Dysfunction</strong>. 🎭
+        </p>
+
+        <p class="pop-in">
+            Sometimes, a physical brain problem completely changes who a person is! This is a significant alteration of the person's normal, pre-disease personality (premorbid personality). Just like before, the person is completely awake, and their global intellect might be fine. But their personality changes drastically: they might laugh and cry unpredictably (emotional lability), they can't control their urges (poor impulse control), they stop caring about anything (apathy), they become angry and hostile, or their normal personality traits just become incredibly exaggerated!
+        </p>
+
+        <p class="pop-in">
+            <strong>Etiology (Why does their personality change?):</strong><br>
+            It can be caused by special types of seizures in the temporal lobe of the brain (Complex partial seizures), a brain tumor (Cerebral neoplasm), blood vessel problems in the brain (Cerebrovascular disease), or a severe head injury.
+        </p>
+
+        <p class="pop-in">
+            <strong>Management:</strong><br>
+            To help them, doctors must first treat the underlying cause. Then, they can use medicines to smooth out the symptoms, such as mood stabilizers like <strong>lithium</strong> or <strong>carbamazepine</strong>, or antipsychotic medicines to calm them down. 👩‍⚕️
+        </p>
+
+        <p class="pop-in" style="margin-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); padding-top: 40px;">
+            And that beautifully concludes our deep dive into Organic Mental Disorders! You've learned how the physical hardware of the brain can affect the mind, how to spot it, and most importantly, how to kindly care for those experiencing it.<br><br>
+            By the way, join our VIP if you're yet to, for more amazing study materials and other brilliant bonuses (worth #115,000)! 🎁<br>
+            For more details click below
+        </p>
+
+        <div class="pop-in text-center mb-8">
+            <span style="font-size: 40px; line-height: 1;">👇</span><br>
+            <a href="https://tinyurl.com/2dbtvx2b" target="_blank" class="vip-button">Click Here</a>
+        </div>
+
+    </div>
+
+    <!-- JavaScript for Interactions -->
+    <script>
+        // 1. Scroll Progress Bar logic
+        window.addEventListener('scroll', () => {
+            const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
+            const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+            const scrolled = (winScroll / height) * 100;
+            document.getElementById("progress-bar").style.width = scrolled + "%";
+        });
+
+        // 2. Intersection Observer for Pop-in animations
+        document.addEventListener("DOMContentLoaded", function() {
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.15 // Triggers when 15% of the element is visible
+            };
+
+            const observer = new IntersectionObserver((entries, observer) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                        // Optional: stop observing once it's visible if you only want the animation to play once
+                        // observer.unobserve(entry.target); 
+                    }
+                });
+            }, observerOptions);
+
+            const popElements = document.querySelectorAll('.pop-in');
+            popElements.forEach(el => observer.observe(el));
+        });
+    </script>
+</body>
+</html>
